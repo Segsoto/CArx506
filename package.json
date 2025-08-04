@@ -1,0 +1,38 @@
+{
+  "name": "photo-editor-pro",
+  "version": "1.0.0",
+  "description": "Herramientas de edición de imágenes para fotógrafos - Eliminar fondo, mejorar calidad y redimensionar",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sharp": "^0.33.1",
+    "axios": "^1.6.2",
+    "react-dropzone": "^14.2.3",
+    "lucide-react": "^0.294.0",
+    "tailwindcss": "^3.3.6",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0",
+    "eslint-config-next": "14.0.4"
+  },
+  "keywords": [
+    "photography",
+    "image-editing",
+    "background-removal",
+    "image-enhancement",
+    "vercel",
+    "nextjs"
+  ],
+  "author": "Fotógrafo Profesional",
+  "license": "MIT"
+}
